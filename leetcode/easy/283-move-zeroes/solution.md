@@ -3,7 +3,7 @@
 ## Problem Information
 - **Platform:** Leetcode
 - **Difficulty:** Easy
-- **URL:** https://leetcode.com/problems/move-zeroes/submissions/2205922537/
+- **URL:** https://leetcode.com/problems/move-zeroes/submissions/2205923391/
 - **Date:** 2026-11-29
 
 ## Solution
